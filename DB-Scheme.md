@@ -1,4 +1,4 @@
 This is our first version of the DB Scheme:
 
-![DB Scheme-1st Version](https://user-images.githubusercontent.com/45424964/183110409-db6c5d9e-2720-4c78-9465-3491dda6caf3.jpg)
-.
+![DB Scheme-1st Version drawio](https://user-images.githubusercontent.com/45424964/183118222-f6a14d6e-d2f5-4b31-b9be-efb2a39a1848.png)
+
